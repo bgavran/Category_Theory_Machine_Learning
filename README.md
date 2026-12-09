@@ -134,6 +134,7 @@ There might be papers missing, and some papers are in multiple fields. Feel free
 * [Partial Markov Categories](https://arxiv.org/abs/2502.03477)
 * [Random Variables, Conditional Independence and Categories of Abstract Sample Spaces](https://arxiv.org/abs/2503.02477)
 * [A categorical account of the Metropolis-Hastings algorithm](https://arxiv.org/abs/2601.22911)
+* [Statistical models over monads and semirings](https://arxiv.org/abs/2612.13292)
 
 ---
 
